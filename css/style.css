@@ -1,0 +1,996 @@
+/* =====================================================================
+   Feuille de style unique du site personnel
+   Toutes les pages HTML se réfèrent à ce fichier grâce à :
+   <link rel="stylesheet" href="css/style.css">
+   Sommaire :
+     1. Réglages généraux        8. Tableaux
+     2. En-tête et menu          9. Formulaires
+     3. Contenu principal       10. Quiz
+     4. Page d'accueil          11. Pages spécifiques
+     5. Cartes et colonnes      12. Pied de page
+     6. Images et figures       13. Bouton « retour en haut »
+     7. Boutons                 14. Media Queries (responsive)
+   ===================================================================== */
+
+
+/* ---------- 1. Réglages généraux ---------- */
+
+/* Sélecteur universel : on enlève les marges par défaut du navigateur */
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    font-family: "Trebuchet MS", Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #2d3748;
+    background-color: #f4f6fb;
+}
+
+h1, h2, h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    color: #1b2a4a;
+    line-height: 1.3;
+}
+
+h1 {
+    font-size: 2.2em;
+}
+
+h2 {
+    font-size: 1.6em;
+    margin-bottom: 15px;
+    padding-bottom: 6px;
+    border-bottom: 3px solid #e9a23b;
+}
+
+h3 {
+    font-size: 1.25em;
+    margin-bottom: 8px;
+}
+
+p {
+    margin-bottom: 12px;
+}
+
+a {
+    color: #2c5282;
+}
+
+a:hover {
+    color: #e9a23b;
+}
+
+/* Les images ne dépassent jamais la largeur de leur conteneur */
+img {
+    max-width: 100%;
+}
+
+ul, ol {
+    margin-left: 25px;
+    margin-bottom: 12px;
+}
+
+li {
+    margin-bottom: 6px;
+}
+
+/* Mise en valeur du texte (balises <strong>, <em>, <mark>) */
+strong {
+    color: #1b2a4a;
+}
+
+mark {
+    background-color: #fde9c8;
+    color: #1b2a4a;
+    padding: 0px 4px;
+    border-radius: 4px;
+}
+
+
+/* ---------- 2. En-tête et menu de navigation ---------- */
+
+.entete {
+    background-image: linear-gradient(to right, #1b2a4a, #2c5282);
+    color: white;
+    padding: 18px 5% 6px 5%;
+    box-shadow: 0px 3px 10px rgba(0, 0, 0, 0.25);
+}
+
+.entete-haut {
+    display: flex;
+    gap: 15px;
+}
+
+.identite {
+    flex: 1;
+}
+
+.logo {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.7em;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #e9a23b;
+}
+
+.logo:hover {
+    color: #e9a23b;
+}
+
+.slogan {
+    font-size: 0.9em;
+    font-style: italic;
+    color: #cbd5e0;
+    margin-bottom: 0px;
+}
+
+/* Bouton « Menu » : caché sur grand écran, visible sur mobile/tablette */
+.bouton-menu {
+    display: none;
+    background-color: #e9a23b;
+    color: #1b2a4a;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 16px;
+    height: 40px;
+    font-size: 1em;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.bouton-menu:hover {
+    background-color: white;
+}
+
+/* Le menu est une liste à puces affichée horizontalement avec Flexbox */
+nav ul {
+    display: flex;
+    gap: 4px;
+    list-style-type: none;
+    margin: 12px 0px 0px 0px;
+}
+
+nav li {
+    padding: 8px 0px;
+    margin-bottom: 0px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 0.95em;
+    padding: 8px 10px;
+    border-radius: 6px;
+}
+
+nav a:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+    color: #e9a23b;
+}
+
+/* Lien de la page courante */
+nav a.actif {
+    background-color: #e9a23b;
+    color: #1b2a4a;
+    font-weight: bold;
+}
+
+
+/* ---------- 3. Contenu principal ---------- */
+
+main {
+    max-width: 1100px;
+    margin: 0px auto;      /* margin auto : centre le contenu horizontalement */
+    padding: 30px 20px;
+}
+
+/* Bannière de titre en haut de chaque page */
+.banniere {
+    background-image: linear-gradient(to right, #2c5282, #1b2a4a);
+    color: white;
+    text-align: center;
+    padding: 35px 25px;
+    border-radius: 14px;
+    margin-bottom: 30px;
+    box-shadow: 0px 6px 16px rgba(27, 42, 74, 0.3);
+}
+
+.banniere h1 {
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
+    margin-bottom: 8px;
+}
+
+.banniere p {
+    color: #e2e8f0;
+    font-size: 1.1em;
+    margin-bottom: 0px;
+}
+
+/* Bloc blanc arrondi utilisé pour les sections */
+.carte {
+    background-color: white;
+    border-radius: 14px;
+    padding: 25px 30px 12px 30px;
+    margin-bottom: 30px;
+    box-shadow: 0px 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.intro {
+    font-size: 1.1em;
+    text-align: justify;
+}
+
+.petit {
+    font-size: 0.85em;
+    color: #718096;
+}
+
+.centre {
+    text-align: center;
+}
+
+
+/* ---------- 4. Page d'accueil ---------- */
+
+.hero {
+    display: flex;
+    gap: 40px;
+    background-image: radial-gradient(#ffffff, #e6ecf7);
+    border-radius: 18px;
+    padding: 40px;
+    margin-bottom: 30px;
+    box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.hero-photo {
+    width: 260px;
+    text-align: center;
+}
+
+.hero-photo img {
+    width: 240px;
+    height: 240px;
+    border-radius: 50%;
+    border: 6px solid white;
+    box-shadow: 0px 6px 18px rgba(27, 42, 74, 0.35);
+}
+
+.hero-texte {
+    flex: 1;
+}
+
+.hero-texte h1 {
+    font-size: 2.4em;
+    margin-bottom: 6px;
+}
+
+.hero-texte h1 span {
+    color: #e9a23b;
+}
+
+.sous-titre {
+    font-size: 1.2em;
+    font-variant: small-caps;
+    color: #2c5282;
+    font-weight: bold;
+}
+
+.bio {
+    text-align: justify;
+    font-size: 1.05em;
+}
+
+/* Icônes des réseaux sociaux */
+.reseaux {
+    margin-top: 18px;
+}
+
+.reseaux img {
+    width: 44px;
+    height: 44px;
+    margin-right: 8px;
+    border-radius: 50%;
+}
+
+.reseaux img:hover {
+    box-shadow: 0px 0px 0px 4px #e9a23b;
+}
+
+/* Chiffres clés */
+.chiffre {
+    text-align: center;
+}
+
+.chiffre strong {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 2.4em;
+    color: #e9a23b;
+}
+
+.chiffre p {
+    margin-bottom: 0px;
+}
+
+/* Vidéo de présentation */
+video {
+    max-width: 100%;
+    border-radius: 12px;
+    box-shadow: 0px 4px 14px rgba(0, 0, 0, 0.2);
+}
+
+
+/* ---------- 5. Cartes et colonnes (Flexbox) ---------- */
+
+/* Une « ligne » place ses colonnes côte à côte */
+.ligne {
+    display: flex;
+    gap: 25px;
+    margin-bottom: 25px;
+}
+
+/* flex: 1 donne la même largeur à chaque colonne */
+.colonne {
+    flex: 1;
+}
+
+.colonne-large {
+    flex: 2;
+}
+
+/* Cartes-liens de la page d'accueil */
+.carte-lien {
+    background-color: white;
+    border-radius: 14px;
+    padding: 22px;
+    text-decoration: none;
+    color: #2d3748;
+    border-top: 5px solid #2c5282;
+    box-shadow: 0px 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.carte-lien:hover {
+    border-top: 5px solid #e9a23b;
+    box-shadow: 0px 8px 22px rgba(0, 0, 0, 0.18);
+    color: #2d3748;
+}
+
+.carte-lien p {
+    margin-bottom: 0px;
+}
+
+.icone-carte {
+    font-size: 2em;
+}
+
+/* Petites étiquettes (technologies, catégories...) */
+.etiquette {
+    background-color: #ebf4ff;
+    color: #2c5282;
+    font-size: 0.85em;
+    font-weight: bold;
+    padding: 2px 10px;
+    border-radius: 12px;
+    white-space: nowrap;
+}
+
+/* Encadré complémentaire (balise <aside>) */
+aside {
+    background-color: #fff8eb;
+    border-left: 5px solid #e9a23b;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+aside h2, aside h3 {
+    border-bottom: none;
+    font-size: 1.2em;
+}
+
+
+/* ---------- 6. Images et figures ---------- */
+
+figure {
+    background-color: white;
+    border-radius: 12px;
+    padding: 10px;
+    box-shadow: 0px 4px 14px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+figure:hover {
+    box-shadow: 0px 8px 24px rgba(0, 0, 0, 0.22);
+}
+
+figure img {
+    border-radius: 8px;
+}
+
+figcaption {
+    font-size: 0.9em;
+    font-style: italic;
+    color: #4a5568;
+    padding-top: 8px;
+}
+
+/* Image flottante (habillage du texte) */
+.flottante {
+    float: right;
+    width: 260px;
+    margin: 0px 0px 15px 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+
+/* ---------- 7. Boutons ---------- */
+
+.bouton {
+    background-color: #e9a23b;
+    color: #1b2a4a;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 10px 22px;
+    border-radius: 25px;
+    border: 2px solid #e9a23b;
+    font-size: 1em;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.bouton:hover {
+    background-color: #1b2a4a;
+    border-color: #1b2a4a;
+    color: white;
+}
+
+.bouton-secondaire {
+    background-color: white;
+    color: #1b2a4a;
+    border: 2px solid #1b2a4a;
+}
+
+.actions {
+    margin-top: 22px;
+    line-height: 3;
+}
+
+/* Boutons de filtre (page compétences) */
+.filtres {
+    text-align: center;
+    margin-bottom: 25px;
+    line-height: 3;
+}
+
+.filtre {
+    background-color: white;
+    color: #2c5282;
+    border: 2px solid #2c5282;
+    border-radius: 20px;
+    padding: 6px 16px;
+    font-size: 0.95em;
+    cursor: pointer;
+}
+
+.filtre:hover {
+    background-color: #ebf4ff;
+}
+
+/* Bouton « Voir les détails » */
+.bouton-details {
+    background-color: #ebf4ff;
+    color: #2c5282;
+    border: 1px solid #2c5282;
+    border-radius: 6px;
+    padding: 5px 12px;
+    cursor: pointer;
+}
+
+.bouton-details:hover {
+    background-color: #2c5282;
+    color: white;
+}
+
+
+/* ---------- 8. Tableaux ---------- */
+
+/* Le conteneur permet de faire défiler le tableau sur petit écran */
+.tableau-defilant {
+    overflow: auto;
+    margin-bottom: 15px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+caption {
+    caption-side: top;
+    font-weight: bold;
+    font-size: 1.1em;
+    color: #1b2a4a;
+    padding: 10px;
+}
+
+th {
+    background-color: #1b2a4a;
+    color: white;
+    padding: 10px;
+    text-align: left;
+}
+
+td {
+    padding: 9px 10px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+tbody tr:hover {
+    background-color: #fff8eb;
+}
+
+tfoot td {
+    background-color: #ebf4ff;
+    font-weight: bold;
+    color: #1b2a4a;
+}
+
+.semestre {
+    background-color: #f7fafc;
+    font-weight: bold;
+    color: #2c5282;
+    text-align: center;
+}
+
+.etoiles {
+    color: #e9a23b;
+    font-size: 1.2em;
+    white-space: nowrap;
+}
+
+
+/* ---------- 9. Formulaires ---------- */
+
+fieldset {
+    border: 2px solid #cbd5e0;
+    border-radius: 12px;
+    padding: 15px 22px 20px 22px;
+    margin-bottom: 22px;
+    background-color: white;
+}
+
+legend {
+    font-weight: bold;
+    color: #1b2a4a;
+    padding: 0px 10px;
+    font-size: 1.05em;
+}
+
+.champ {
+    margin-bottom: 14px;
+}
+
+.champ label {
+    font-weight: bold;
+    color: #2d3748;
+}
+
+/* Sélecteurs d'attribut : on cible les champs selon leur type */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="number"],
+select,
+textarea {
+    width: 92%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #a0aec0;
+    border-radius: 8px;
+    font-family: "Trebuchet MS", Helvetica, sans-serif;
+    font-size: 1em;
+    background-color: #fdfdfd;
+}
+
+input[type="number"] {
+    width: 120px;
+}
+
+input[type="range"] {
+    width: 60%;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #e9a23b;
+    background-color: #fffdf8;
+    box-shadow: 0px 0px 6px rgba(233, 162, 59, 0.7);
+}
+
+.cache {
+    display: none;
+}
+
+.message-info {
+    color: #2f855a;
+    font-weight: bold;
+}
+
+/* Encadré provisoire : rubrique à compléter avec vos informations
+   (à supprimer quand toutes les rubriques sont remplies) */
+.a-completer {
+    background-color: #fffbea;
+    border: 2px dashed #e9a23b;
+    border-radius: 10px;
+    padding: 15px 20px;
+    color: #744210;
+    font-style: italic;
+}
+
+
+/* ---------- 10. Quiz ---------- */
+
+.question {
+    border-left: 6px solid #2c5282;
+}
+
+.question legend {
+    background-color: #2c5282;
+    color: white;
+    border-radius: 6px;
+    padding: 3px 12px;
+}
+
+.enonce {
+    font-weight: bold;
+    margin: 8px 0px 10px 0px;
+}
+
+.question label {
+    cursor: pointer;
+}
+
+.question label:hover {
+    color: #2c5282;
+    text-decoration: underline;
+}
+
+.boutons-quiz {
+    text-align: center;
+    line-height: 3;
+}
+
+.carte-resultat {
+    background-color: white;
+    border: 3px solid #2c5282;
+    border-radius: 14px;
+    padding: 25px 30px;
+    margin-top: 25px;
+    box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+.note {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 2.6em;
+    font-weight: bold;
+    text-align: center;
+}
+
+.barre-score {
+    background-color: #e2e8f0;
+    border-radius: 10px;
+    height: 16px;
+    margin-bottom: 15px;
+}
+
+.remplissage-score {
+    height: 16px;
+    border-radius: 10px;
+    background-color: #2c5282;
+}
+
+.juste {
+    color: #2f855a;
+}
+
+.faux {
+    color: #c53030;
+}
+
+
+/* ---------- 11. Pages spécifiques ---------- */
+
+/* Frise chronologique (parcours académique) */
+.frise {
+    list-style-type: none;
+    border-left: 4px solid #e9a23b;
+    margin-left: 15px;
+    padding-left: 30px;
+}
+
+.frise li {
+    position: relative;     /* repère pour le point positionné en absolu */
+    margin-bottom: 25px;
+}
+
+.point {
+    position: absolute;
+    left: -43px;
+    top: 4px;
+    width: 16px;
+    height: 16px;
+    background-color: #2c5282;
+    border: 3px solid #e9a23b;
+    border-radius: 50%;
+}
+
+.date {
+    font-weight: bold;
+    color: #e9a23b;
+    font-variant: small-caps;
+}
+
+/* Barres de niveau (compétences) */
+.competence {
+    margin-bottom: 14px;
+}
+
+.competence p {
+    margin-bottom: 3px;
+}
+
+.barre {
+    background-color: #e2e8f0;
+    border-radius: 10px;
+    height: 12px;
+}
+
+.niveau {
+    height: 12px;
+    border-radius: 10px;
+    background-image: linear-gradient(to right, #2c5282, #e9a23b);
+}
+
+.n40 { width: 40%; }
+.n50 { width: 50%; }
+.n60 { width: 60%; }
+.n70 { width: 70%; }
+.n75 { width: 75%; }
+.n80 { width: 80%; }
+.n85 { width: 85%; }
+.n90 { width: 90%; }
+
+/* Articles (stages, événements, projets) */
+article {
+    margin-bottom: 25px;
+}
+
+article header {
+    margin-bottom: 10px;
+}
+
+.infos {
+    list-style-type: none;
+    margin-left: 0px;
+}
+
+.infos li {
+    margin-bottom: 4px;
+}
+
+.details {
+    background-color: #f7fafc;
+    border: 1px dashed #a0aec0;
+    border-radius: 10px;
+    padding: 15px 20px;
+    margin-top: 12px;
+}
+
+/* Titre h3 suivi directement d'un paragraphe (sélecteur « + ») */
+h3 + p {
+    color: #4a5568;
+}
+
+/* Témoignages */
+.temoignage {
+    background-color: #f7fafc;
+    border-left: 5px solid #2c5282;
+    border-radius: 10px;
+    padding: 15px 20px;
+}
+
+.temoignage p {
+    font-style: italic;
+}
+
+.citation {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.3em;
+    font-style: italic;
+    color: #2c5282;
+    text-align: center;
+    min-height: 70px;
+}
+
+iframe {
+    width: 100%;
+    height: 320px;
+    border: none;
+    border-radius: 12px;
+}
+
+
+/* ---------- 12. Pied de page ---------- */
+
+footer {
+    background-color: #1b2a4a;
+    color: #cbd5e0;
+    padding: 30px 5% 15px 5%;
+    margin-top: 20px;
+}
+
+footer h3 {
+    color: #e9a23b;
+    font-size: 1.1em;
+}
+
+footer a {
+    color: #e2e8f0;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #e9a23b;
+    text-decoration: underline;
+}
+
+footer p {
+    color: #cbd5e0;
+}
+
+footer ul {
+    list-style-type: none;
+    margin-left: 0px;
+}
+
+.pied-colonnes {
+    display: flex;
+    gap: 30px;
+}
+
+.copyright {
+    text-align: center;
+    font-size: 0.85em;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    margin-top: 15px;
+    padding-top: 15px;
+    margin-bottom: 0px;
+}
+
+
+/* ---------- 13. Bouton « retour en haut » (positionnement fixe) ---------- */
+
+.retour-haut {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 10;
+    width: 46px;
+    height: 46px;
+    line-height: 46px;
+    text-align: center;
+    font-size: 1.4em;
+    font-weight: bold;
+    text-decoration: none;
+    color: #1b2a4a;
+    background-color: #e9a23b;
+    border-radius: 50%;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.retour-haut:hover {
+    background-color: #1b2a4a;
+    color: white;
+}
+
+
+/* ---------- 14. Media Queries (responsive design) ----------
+   Rappel du cours : les @media se placent après tout le reste du CSS. */
+
+/* Tablettes et petits ordinateurs : le menu devient vertical
+   et s'ouvre avec le bouton « Menu » (voir js/script.js) */
+@media only screen and (max-width: 1024px) {
+    .bouton-menu {
+        display: flex;
+    }
+
+    nav ul {
+        display: none;
+        flex-direction: column;
+        gap: 0px;
+    }
+
+    nav li {
+        padding: 10px 0px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    }
+
+    .hero {
+        padding: 30px;
+    }
+}
+
+/* Téléphones : les colonnes s'empilent verticalement */
+@media only screen and (max-width: 600px) {
+    body {
+        font-size: 15px;
+    }
+
+    h1 {
+        font-size: 1.7em;
+    }
+
+    .logo {
+        font-size: 1.3em;
+    }
+
+    main {
+        padding: 20px 12px;
+    }
+
+    .hero,
+    .ligne,
+    .pied-colonnes {
+        flex-direction: column;
+    }
+
+    .hero {
+        padding: 25px 18px;
+        gap: 15px;
+    }
+
+    .hero-photo {
+        width: 100%;
+    }
+
+    .hero-photo img {
+        width: 170px;
+        height: 170px;
+    }
+
+    .hero-texte h1 {
+        font-size: 1.8em;
+    }
+
+    .bio,
+    .intro {
+        text-align: left;
+    }
+
+    .chiffre strong {
+        font-size: 1.9em;
+    }
+
+    .carte {
+        padding: 20px 16px;
+    }
+
+    .flottante {
+        float: none;
+        width: 100%;
+        margin: 0px 0px 15px 0px;
+    }
+
+    input[type="range"] {
+        width: 90%;
+    }
+}

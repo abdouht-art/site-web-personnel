@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stages et expériences | Abderahmen HATIT</title>
+    <!-- Toutes les pages utilisent la même feuille de style externe -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="haut">
+
+    <!-- ===================== EN-TÊTE (commun à toutes les pages) ===================== -->
+    <header class="entete">
+        <div class="entete-haut">
+            <div class="identite">
+                <a href="index.html" class="logo">Abderahmen <span>HATIT</span></a>
+                <p class="slogan">Site personnel – Élève ingénieure en Génie Informatique à l'IIT</p>
+            </div>
+            <!-- Bouton visible uniquement sur tablette / mobile (voir js/script.js) -->
+            <button type="button" class="bouton-menu" id="boutonMenu">&#9776; Menu</button>
+        </div>
+
+        <!-- Menu de navigation principal -->
+        <nav>
+            <ul id="menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="parcours.html">Parcours</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="stages.html" class="actif">Stages</a></li>
+                <li><a href="evenements.html">Événements</a></li>
+                <li><a href="matieres.html">Matières</a></li>
+                <li><a href="passions.html">Passions</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+                <li><a href="temoignage.html">Témoignage</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ===================== CONTENU PRINCIPAL ===================== -->
+    <main>
+        <section class="banniere">
+            <h1>Stages &amp; expériences</h1>
+            <p>Lieu, durée et objectif de chaque expérience</p>
+        </section>
+
+        <section class="carte">
+            <h2>&#128188; Mes stages</h2>
+            <p>Je n'ai pas encore effectué de stage. Cette rubrique sera complétée après mon premier
+            stage en entreprise.</p>
+        </section>
+
+        <div class="ligne">
+            <section class="carte colonne-large">
+                <h2>&#128736;&#65039; Mes expériences de projet</h2>
+
+                <!-- Une expérience est un contenu autonome : balise article -->
+                <article>
+                    <header>
+                        <h3>Mini-projet : création de mon site web personnel</h3>
+                        <p><span class="etiquette">2026</span> <span class="etiquette">Projet individuel</span></p>
+                    </header>
+                    <ul class="infos">
+                        <li>&#128205; <strong>Lieu :</strong> Institut International de Technologie (IIT), Sfax</li>
+                        <li>&#9201;&#65039; <strong>Durée :</strong> de septembre à décembre 2026 (module Programmation Web I)</li>
+                        <li>&#127919; <strong>Objectif :</strong> mettre en pratique HTML5, CSS3 et JavaScript en
+                        réalisant un site personnel de 10 pages.</li>
+                    </ul>
+                    <button type="button" class="bouton-details" id="bouton-experience1">Voir les détails</button>
+                    <div class="details" id="details-experience1">
+                        <p><strong>Travail réalisé :</strong></p>
+                        <ul>
+                            <li>Structure des pages avec les balises sémantiques HTML5 ;</li>
+                            <li>Mise en forme avec une feuille de style unique et adaptation aux téléphones (media queries) ;</li>
+                            <li>Quiz noté sur 20 et formulaire de contact en JavaScript ;</li>
+                            <li>Hébergement du site sur GitHub Pages.</li>
+                        </ul>
+                        <p><strong>Technologies :</strong>
+                            <span class="etiquette">HTML5</span>
+                            <span class="etiquette">CSS3</span>
+                            <span class="etiquette">JavaScript</span>
+                            <span class="etiquette">GitHub</span>
+                        </p>
+                    </div>
+                </article>
+            </section>
+
+            <aside class="colonne">
+                <h3>&#128270; Vous proposez un stage ?</h3>
+                <p>N'hésitez pas à me contacter : je serai ravie d'échanger avec vous.</p>
+                <p><a href="contact.html" class="bouton">Me contacter</a></p>
+            </aside>
+        </div>
+
+        <!-- Tableau de synthèse -->
+        <section class="carte">
+            <h2>Synthèse</h2>
+            <div class="tableau-defilant">
+                <table>
+                    <caption>Récapitulatif de mes expériences</caption>
+                    <thead>
+                        <tr>
+                            <th>Expérience</th>
+                            <th>Lieu</th>
+                            <th>Durée</th>
+                            <th>Objectif</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Mini-projet : site web personnel</td>
+                            <td>IIT, Sfax</td>
+                            <td>Septembre – décembre 2026</td>
+                            <td>Mettre en pratique HTML, CSS et JavaScript</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="4">Stages en entreprise : aucun pour le moment</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===================== PIED DE PAGE (commun à toutes les pages) ===================== -->
+    <footer>
+        <div class="pied-colonnes">
+            <section class="colonne">
+                <h3>À propos</h3>
+                <p>Site personnel réalisé dans le cadre du mini-projet de Programmation Web I
+                (1ère année Génie Informatique, IIT – 2026/2027).</p>
+            </section>
+            <section class="colonne">
+                <h3>Liens rapides</h3>
+                <ul>
+                    <li><a href="parcours.html">Parcours académique</a></li>
+                    <li><a href="quiz.html">Tester ses connaissances (quiz)</a></li>
+                    <li><a href="contact.html">Me contacter</a></li>
+                </ul>
+            </section>
+            <section class="colonne">
+                <h3>Contact</h3>
+                <ul>
+                    <li>&#9993;&#65039; <a href="mailto:hatitabderahmen9@gmail.com">hatitabderahmen9@gmail.com</a></li>
+                    <li>&#128222; +216 21 030 685</li>
+                    <li>&#128205; Sfax, Tunisie</li>
+                </ul>
+            </section>
+        </div>
+        <p class="copyright">&copy; 2026 Abderahmen Hatit – Mini-projet Programmation Web I – Institut International de Technologie</p>
+    </footer>
+
+    <!-- Lien vers l'ancre « haut » (id de la balise body) -->
+    <a href="#haut" class="retour-haut" title="Retour en haut de la page">&#8593;</a>
+
+    <!-- Scripts placés à la fin du body : les éléments HTML existent déjà quand ils s'exécutent -->
+    <script src="js/script.js"></script>
+    <script src="js/stages.js"></script>
+</body>
+</html>

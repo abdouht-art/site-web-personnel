@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Abderahmen HATIT</title>
+    <!-- Toutes les pages utilisent la même feuille de style externe -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="haut">
+
+    <!-- ===================== EN-TÊTE (commun à toutes les pages) ===================== -->
+    <header class="entete">
+        <div class="entete-haut">
+            <div class="identite">
+                <a href="index.html" class="logo">Abderahmen <span>HATIT</span></a>
+                <p class="slogan">Site personnel – Élève ingénieure en Génie Informatique à l'IIT</p>
+            </div>
+            <!-- Bouton visible uniquement sur tablette / mobile (voir js/script.js) -->
+            <button type="button" class="bouton-menu" id="boutonMenu">&#9776; Menu</button>
+        </div>
+
+        <!-- Menu de navigation principal -->
+        <nav>
+            <ul id="menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="parcours.html">Parcours</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="stages.html">Stages</a></li>
+                <li><a href="evenements.html">Événements</a></li>
+                <li><a href="matieres.html">Matières</a></li>
+                <li><a href="passions.html">Passions</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+                <li><a href="temoignage.html">Témoignage</a></li>
+                <li><a href="contact.html" class="actif">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ===================== CONTENU PRINCIPAL ===================== -->
+    <main>
+        <section class="banniere">
+            <h1>Contactez-moi</h1>
+            <p>Une question, une proposition de stage ou de projet ? Écrivez-moi !</p>
+        </section>
+
+        <div class="ligne">
+            <section class="carte colonne-large">
+                <h2>&#9993;&#65039; Formulaire de contact</h2>
+                <p class="petit">Les champs marqués d'une * sont obligatoires. À l'envoi, votre logiciel de
+                messagerie s'ouvre avec le message déjà rempli.</p>
+
+                <!-- action="mailto:..." : le formulaire est envoyé par e-mail.
+                     method="get" : le sujet (name="subject") et le texte (name="body") sont ajoutés à l'adresse.
+                     onsubmit : avant l'envoi, JavaScript prépare le texte du message (js/contact.js). -->
+                <form id="formContact" action="mailto:hatitabderahmen9@gmail.com" method="get" onsubmit="preparerMessage()">
+
+                    <fieldset>
+                        <legend>Vos coordonnées</legend>
+                        <p class="champ">
+                            <label for="nom">Nom * :</label><br>
+                            <input type="text" id="nom" placeholder="Ex : Ben Salah" required autofocus>
+                        </p>
+                        <p class="champ">
+                            <label for="prenomContact">Prénom * :</label><br>
+                            <input type="text" id="prenomContact" placeholder="Ex : Amine" required>
+                        </p>
+                        <p class="champ">
+                            <label for="email">Adresse e-mail * :</label><br>
+                            <input type="email" id="email" placeholder="Ex : amine@exemple.com" required>
+                        </p>
+                        <p class="champ">
+                            <label for="telephone">Téléphone (8 chiffres) :</label><br>
+                            <input type="tel" id="telephone" placeholder="Ex : 22123456"
+                                   pattern="[0-9]{8}" title="Le numéro doit contenir exactement 8 chiffres">
+                        </p>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Votre message</legend>
+                        <p class="champ">
+                            <label for="sujet">Sujet * :</label><br>
+                            <select name="subject" id="sujet" required>
+                                <option value="">-- Choisissez un sujet --</option>
+                                <optgroup label="Professionnel">
+                                    <option value="Proposition de stage">Proposition de stage</option>
+                                    <option value="Collaboration sur un projet">Collaboration sur un projet</option>
+                                </optgroup>
+                                <optgroup label="Autre">
+                                    <option value="Question sur mon parcours">Question sur mon parcours</option>
+                                    <option value="Message personnel">Message personnel</option>
+                                </optgroup>
+                            </select>
+                        </p>
+                        <p class="champ">
+                            Comment avez-vous connu mon site ?<br>
+                            <input type="radio" name="connu" value="IIT" id="connuIIT"> <label for="connuIIT">À l'IIT</label>
+                            <input type="radio" name="connu" value="GitHub" id="connuGithub"> <label for="connuGithub">GitHub</label>
+                            <input type="radio" name="connu" value="Un ami" id="connuAmi"> <label for="connuAmi">Un ami</label>
+                            <input type="radio" name="connu" value="Autre" id="connuAutre"> <label for="connuAutre">Autre</label>
+                        </p>
+                        <p class="champ">
+                            <label for="message">Message * :</label><br>
+                            <textarea id="message" rows="7" maxlength="500" placeholder="Écrivez votre message ici..." required></textarea><br>
+                            <span class="petit" id="compteur">0 / 500 caractères</span>
+                        </p>
+                        <!-- Zone cachée (display: none) : contient le texte complet du mail préparé par JavaScript -->
+                        <textarea name="body" id="corps" class="cache"></textarea>
+                    </fieldset>
+
+                    <p class="actions">
+                        <input type="submit" value="Envoyer le message" class="bouton">
+                        <input type="reset" value="Effacer" class="bouton bouton-secondaire">
+                    </p>
+                    <p class="message-info" id="confirmation"></p>
+                </form>
+            </section>
+
+            <aside class="colonne">
+                <h3>&#128205; Mes coordonnées</h3>
+                <ul class="infos">
+                    <li>&#9993;&#65039; <a href="mailto:hatitabderahmen9@gmail.com">hatitabderahmen9@gmail.com</a></li>
+                    <li>&#128222; +216 21 030 685</li>
+                    <li>&#127979; IIT – Sfax, Tunisie</li>
+                </ul>
+                <h3>&#127760; Retrouvez-moi aussi sur GitHub</h3>
+                <div class="reseaux">
+                    <a href="https://github.com/abdouht-art" target="_blank" title="Mon profil GitHub"><img src="images/icones/github.png" alt="GitHub"></a>
+                </div>
+                <p><a href="https://github.com/abdouht-art" target="_blank">github.com/abdouht-art</a></p>
+            </aside>
+        </div>
+    </main>
+
+    <!-- ===================== PIED DE PAGE (commun à toutes les pages) ===================== -->
+    <footer>
+        <div class="pied-colonnes">
+            <section class="colonne">
+                <h3>À propos</h3>
+                <p>Site personnel réalisé dans le cadre du mini-projet de Programmation Web I
+                (1ère année Génie Informatique, IIT – 2026/2027).</p>
+            </section>
+            <section class="colonne">
+                <h3>Liens rapides</h3>
+                <ul>
+                    <li><a href="parcours.html">Parcours académique</a></li>
+                    <li><a href="quiz.html">Tester ses connaissances (quiz)</a></li>
+                    <li><a href="contact.html">Me contacter</a></li>
+                </ul>
+            </section>
+            <section class="colonne">
+                <h3>Contact</h3>
+                <ul>
+                    <li>&#9993;&#65039; <a href="mailto:hatitabderahmen9@gmail.com">hatitabderahmen9@gmail.com</a></li>
+                    <li>&#128222; +216 21 030 685</li>
+                    <li>&#128205; Sfax, Tunisie</li>
+                </ul>
+            </section>
+        </div>
+        <p class="copyright">&copy; 2026 Abderahmen Hatit – Mini-projet Programmation Web I – Institut International de Technologie</p>
+    </footer>
+
+    <!-- Lien vers l'ancre « haut » (id de la balise body) -->
+    <a href="#haut" class="retour-haut" title="Retour en haut de la page">&#8593;</a>
+
+    <!-- Scripts placés à la fin du body : les éléments HTML existent déjà quand ils s'exécutent -->
+    <script src="js/script.js"></script>
+    <script src="js/contact.js"></script>
+</body>
+</html>

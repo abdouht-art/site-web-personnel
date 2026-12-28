@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parcours académique | Abderahmen HATIT</title>
+    <!-- Toutes les pages utilisent la même feuille de style externe -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="haut">
+
+    <!-- ===================== EN-TÊTE (commun à toutes les pages) ===================== -->
+    <header class="entete">
+        <div class="entete-haut">
+            <div class="identite">
+                <a href="index.html" class="logo">Abderahmen <span>HATIT</span></a>
+                <p class="slogan">Site personnel – Élève ingénieure en Génie Informatique à l'IIT</p>
+            </div>
+            <!-- Bouton visible uniquement sur tablette / mobile (voir js/script.js) -->
+            <button type="button" class="bouton-menu" id="boutonMenu">&#9776; Menu</button>
+        </div>
+
+        <!-- Menu de navigation principal -->
+        <nav>
+            <ul id="menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="parcours.html" class="actif">Parcours</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="stages.html">Stages</a></li>
+                <li><a href="evenements.html">Événements</a></li>
+                <li><a href="matieres.html">Matières</a></li>
+                <li><a href="passions.html">Passions</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+                <li><a href="temoignage.html">Témoignage</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ===================== CONTENU PRINCIPAL ===================== -->
+    <main>
+        <section class="banniere">
+            <h1>Parcours académique</h1>
+            <p>Mes études, étape par étape, et les diplômes obtenus</p>
+        </section>
+
+        <div class="ligne">
+            <!-- Frise chronologique : liste ordonnée stylée en CSS -->
+            <section class="carte colonne-large">
+                <h2>Ma formation</h2>
+                <ol class="frise">
+                    <li>
+                        <span class="point"></span>
+                        <p class="date">2026 – aujourd'hui</p>
+                        <h3>Cycle ingénieur en Génie Informatique – 1ère année</h3>
+                        <p>Institut International de Technologie (IIT), Sfax.</p>
+                    </li>
+                    <li>
+                        <span class="point"></span>
+                        <p class="date">2023 – 2025</p>
+                        <h3>Cycle préparatoire aux études d'ingénieurs</h3>
+                        <p>Institut Préparatoire aux Études d'Ingénieurs de Sfax (IPEIS).</p>
+                    </li>
+                    <li>
+                        <span class="point"></span>
+                        <p class="date">2023</p>
+                        <h3>Baccalauréat – section Sciences</h3>
+                        <p>Lycée Tayeb Mhiri. Mention <strong>Bien</strong>.</p>
+                    </li>
+                </ol>
+            </section>
+
+            <!-- Informations complémentaires -->
+            <aside class="colonne">
+                <h3>&#128220; Certificat</h3>
+                <p>Certificat de langue française – <strong>niveau B2</strong>.</p>
+                <h3>&#127891; Formation actuelle</h3>
+                <p>Élève ingénieure en <mark>1ère année de Génie Informatique</mark> à l'IIT de Sfax.</p>
+            </aside>
+        </div>
+
+        <!-- Diplômes en images : balises figure et figcaption -->
+        <section class="carte">
+            <h2>Mes diplômes et certificats</h2>
+            <div class="ligne">
+                <figure class="colonne">
+                    <img src="images/diplomes/baccalaureat.jpg" alt="Baccalauréat Sciences 2023" title="Baccalauréat 2023">
+                    <figcaption>Baccalauréat Sciences – mention Bien (2023)</figcaption>
+                </figure>
+                <figure class="colonne">
+                    <img src="images/diplomes/prepa.jpg" alt="Cycle préparatoire à l'IPEIS" title="IPEIS 2023 – 2025">
+                    <figcaption>Cycle préparatoire – IPEIS (2023 – 2025)</figcaption>
+                </figure>
+                <figure class="colonne">
+                    <img src="images/diplomes/certificat.jpg" alt="Certificat de français niveau B2" title="Certificat B2">
+                    <figcaption>Certificat de langue française – niveau B2</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- Tableau récapitulatif des diplômes -->
+        <section class="carte">
+            <h2>Récapitulatif</h2>
+            <div class="tableau-defilant">
+                <table>
+                    <caption>Tableau de mon parcours</caption>
+                    <thead>
+                        <tr>
+                            <th>Diplôme / formation</th>
+                            <th>Établissement</th>
+                            <th>Année</th>
+                            <th>Mention / niveau</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Baccalauréat – section Sciences</td>
+                            <td>Lycée Tayeb Mhiri</td>
+                            <td>2023</td>
+                            <td>Bien</td>
+                        </tr>
+                        <tr>
+                            <td>Cycle préparatoire aux études d'ingénieurs</td>
+                            <td>IPEIS, Sfax</td>
+                            <td>2023 – 2025</td>
+                            <td>–</td>
+                        </tr>
+                        <tr>
+                            <td>Certificat de langue française</td>
+                            <td colspan="2">–</td>
+                            <td>B2</td>
+                        </tr>
+                        <tr>
+                            <td>Cycle ingénieur en Génie Informatique</td>
+                            <td>IIT, Sfax</td>
+                            <td>2026 – …</td>
+                            <td>En cours</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===================== PIED DE PAGE (commun à toutes les pages) ===================== -->
+    <footer>
+        <div class="pied-colonnes">
+            <section class="colonne">
+                <h3>À propos</h3>
+                <p>Site personnel réalisé dans le cadre du mini-projet de Programmation Web I
+                (1ère année Génie Informatique, IIT – 2026/2027).</p>
+            </section>
+            <section class="colonne">
+                <h3>Liens rapides</h3>
+                <ul>
+                    <li><a href="parcours.html">Parcours académique</a></li>
+                    <li><a href="quiz.html">Tester ses connaissances (quiz)</a></li>
+                    <li><a href="contact.html">Me contacter</a></li>
+                </ul>
+            </section>
+            <section class="colonne">
+                <h3>Contact</h3>
+                <ul>
+                    <li>&#9993;&#65039; <a href="mailto:hatitabderahmen9@gmail.com">hatitabderahmen9@gmail.com</a></li>
+                    <li>&#128222; +216 21 030 685</li>
+                    <li>&#128205; Sfax, Tunisie</li>
+                </ul>
+            </section>
+        </div>
+        <p class="copyright">&copy; 2026 Abderahmen Hatit – Mini-projet Programmation Web I – Institut International de Technologie</p>
+    </footer>
+
+    <!-- Lien vers l'ancre « haut » (id de la balise body) -->
+    <a href="#haut" class="retour-haut" title="Retour en haut de la page">&#8593;</a>
+
+    <!-- Scripts placés à la fin du body : les éléments HTML existent déjà quand ils s'exécutent -->
+    <script src="js/script.js"></script>
+</body>
+</html>

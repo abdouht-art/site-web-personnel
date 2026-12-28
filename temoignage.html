@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Témoignage sur l'IIT | Abderahmen HATIT</title>
+    <!-- Toutes les pages utilisent la même feuille de style externe -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="haut">
+
+    <!-- ===================== EN-TÊTE (commun à toutes les pages) ===================== -->
+    <header class="entete">
+        <div class="entete-haut">
+            <div class="identite">
+                <a href="index.html" class="logo">Abderahmen <span>HATIT</span></a>
+                <p class="slogan">Site personnel – Élève ingénieure en Génie Informatique à l'IIT</p>
+            </div>
+            <!-- Bouton visible uniquement sur tablette / mobile (voir js/script.js) -->
+            <button type="button" class="bouton-menu" id="boutonMenu">&#9776; Menu</button>
+        </div>
+
+        <!-- Menu de navigation principal -->
+        <nav>
+            <ul id="menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="parcours.html">Parcours</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="stages.html">Stages</a></li>
+                <li><a href="evenements.html">Événements</a></li>
+                <li><a href="matieres.html">Matières</a></li>
+                <li><a href="passions.html">Passions</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+                <li><a href="temoignage.html" class="actif">Témoignage</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ===================== CONTENU PRINCIPAL ===================== -->
+    <main>
+        <section class="banniere">
+            <h1>Mon témoignage sur l'IIT</h1>
+            <p>Institut International de Technologie – Université Nord-Américaine Privée, Sfax</p>
+        </section>
+
+        <div class="ligne">
+            <!-- Le témoignage est un contenu autonome : balise article -->
+            <article class="carte colonne-large">
+                <h2>Pourquoi j'ai choisi l'IIT</h2>
+                <p class="intro">
+                    Après deux années de classes préparatoires à l'IPEIS, j'ai choisi l'IIT pour poursuivre
+                    mes études d'ingénieure en Génie Informatique. Je cherchais un établissement qui allie
+                    <strong>qualité de l'enseignement</strong>, <strong>pratique</strong> et
+                    <strong>ouverture vers l'entreprise</strong>.
+                </p>
+                <p>
+                    Dès les premières semaines, j'ai apprécié la <mark>proximité avec les enseignants</mark> :
+                    ils sont disponibles, à l'écoute et prennent le temps d'expliquer. Les cours sont
+                    accompagnés de nombreux <em>travaux pratiques</em> et de mini-projets, comme ce site web,
+                    qui permettent d'appliquer directement ce que nous apprenons.
+                </p>
+                <p>
+                    La vie étudiante est également très riche : clubs, hackathons, journées scientifiques
+                    et événements culturels permettent de rencontrer d'autres étudiants et de développer
+                    des compétences humaines indispensables à un futur ingénieur.
+                </p>
+                <p>
+                    En résumé, l'IIT est pour moi <strong>un environnement motivant</strong> où l'on apprend
+                    autant en classe qu'en dehors. Je recommande cette école à toutes celles et à tous ceux
+                    qui veulent devenir ingénieurs !
+                </p>
+            </article>
+
+            <aside class="colonne">
+                <h3>&#128077; Les points forts</h3>
+                <ul>
+                    <li>Enseignants disponibles et pédagogues</li>
+                    <li>Beaucoup de pratique (TP, projets)</li>
+                    <li>Clubs et vie associative dynamiques</li>
+                    <li>Relations avec les entreprises</li>
+                </ul>
+                <h3>&#128161; Mes suggestions</h3>
+                <ul>
+                    <li>Plus de salles de travail en groupe</li>
+                    <li>Davantage de rencontres avec d'anciens étudiants</li>
+                </ul>
+            </aside>
+        </div>
+
+        <!-- Tableau d'évaluation -->
+        <section class="carte">
+            <h2>&#11088; Mon évaluation</h2>
+            <div class="tableau-defilant">
+                <table>
+                    <caption>Évaluation personnelle de l'IIT (note sur 5)</caption>
+                    <thead>
+                        <tr>
+                            <th>Critère</th>
+                            <th>Note</th>
+                            <th>Commentaire</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Qualité de l'enseignement</td>
+                            <td class="etoiles">&#9733;&#9733;&#9733;&#9733;&#9733;</td>
+                            <td>Cours clairs et bien organisés</td>
+                        </tr>
+                        <tr>
+                            <td>Encadrement</td>
+                            <td class="etoiles">&#9733;&#9733;&#9733;&#9733;&#9733;</td>
+                            <td>Enseignants proches des étudiants</td>
+                        </tr>
+                        <tr>
+                            <td>Équipements et laboratoires</td>
+                            <td class="etoiles">&#9733;&#9733;&#9733;&#9733;&#9734;</td>
+                            <td>Salles informatiques bien équipées</td>
+                        </tr>
+                        <tr>
+                            <td>Vie étudiante</td>
+                            <td class="etoiles">&#9733;&#9733;&#9733;&#9733;&#9734;</td>
+                            <td>Nombreux clubs et événements</td>
+                        </tr>
+                        <tr>
+                            <td>Ouverture professionnelle</td>
+                            <td class="etoiles">&#9733;&#9733;&#9733;&#9733;&#9734;</td>
+                            <td>Forums et stages en entreprise</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <div class="ligne">
+            <!-- Formulaire pour ajouter un témoignage (js/temoignage.js) -->
+            <section class="carte colonne">
+                <h2>&#9997;&#65039; Laissez votre témoignage</h2>
+                <form id="formTemoignage">
+                    <p class="champ">
+                        <label for="auteur">Votre nom :</label><br>
+                        <input type="text" id="auteur" placeholder="Ex : Amine B.">
+                    </p>
+                    <p class="champ">
+                        <label for="promotion">Votre niveau :</label><br>
+                        <select id="promotion">
+                            <option>1ère année</option>
+                            <option>2ème année</option>
+                            <option>3ème année</option>
+                            <option>Ancien étudiant</option>
+                        </select>
+                    </p>
+                    <p class="champ">
+                        <label for="noteIIT">Votre note : <strong id="valeurNote">4</strong> / 5</label><br>
+                        <input type="range" id="noteIIT" min="1" max="5" step="1" value="4">
+                    </p>
+                    <p class="champ">
+                        <label for="avis">Votre avis :</label><br>
+                        <textarea id="avis" rows="4" placeholder="Que pensez-vous de l'IIT ?"></textarea>
+                    </p>
+                    <p>
+                        <input type="button" value="Publier mon témoignage" class="bouton" id="boutonPublier">
+                    </p>
+                </form>
+            </section>
+
+            <!-- Liste des témoignages : les nouveaux sont ajoutés par JavaScript -->
+            <section class="carte colonne">
+                <h2>&#128172; Ils parlent de l'IIT</h2>
+                <div id="listeTemoignages">
+                    <article class="temoignage">
+                        <h3>Abderahmen H. – 1ère année <span class="etoiles">&#9733;&#9733;&#9733;&#9733;&#9733;</span></h3>
+                        <p>« Une école où l'on apprend autant en classe qu'en dehors. »</p>
+                    </article>
+                </div>
+                <p class="petit" id="invitation">Soyez le prochain à donner votre avis grâce au formulaire !
+                (Les témoignages ajoutés ne sont pas enregistrés : ce site n'a pas de serveur.)</p>
+            </section>
+        </div>
+
+        <!-- Carte intégrée avec la balise iframe -->
+        <section class="carte">
+            <h2>&#128506;&#65039; Où se trouve l'IIT ?</h2>
+            <iframe src="https://maps.google.com/maps?q=Institut%20International%20de%20Technologie%20Sfax&amp;output=embed"
+                    title="Carte de localisation de l'IIT à Sfax"></iframe>
+        </section>
+    </main>
+
+    <!-- ===================== PIED DE PAGE (commun à toutes les pages) ===================== -->
+    <footer>
+        <div class="pied-colonnes">
+            <section class="colonne">
+                <h3>À propos</h3>
+                <p>Site personnel réalisé dans le cadre du mini-projet de Programmation Web I
+                (1ère année Génie Informatique, IIT – 2026/2027).</p>
+            </section>
+            <section class="colonne">
+                <h3>Liens rapides</h3>
+                <ul>
+                    <li><a href="parcours.html">Parcours académique</a></li>
+                    <li><a href="quiz.html">Tester ses connaissances (quiz)</a></li>
+                    <li><a href="contact.html">Me contacter</a></li>
+                </ul>
+            </section>
+            <section class="colonne">
+                <h3>Contact</h3>
+                <ul>
+                    <li>&#9993;&#65039; <a href="mailto:hatitabderahmen9@gmail.com">hatitabderahmen9@gmail.com</a></li>
+                    <li>&#128222; +216 21 030 685</li>
+                    <li>&#128205; Sfax, Tunisie</li>
+                </ul>
+            </section>
+        </div>
+        <p class="copyright">&copy; 2026 Abderahmen Hatit – Mini-projet Programmation Web I – Institut International de Technologie</p>
+    </footer>
+
+    <!-- Lien vers l'ancre « haut » (id de la balise body) -->
+    <a href="#haut" class="retour-haut" title="Retour en haut de la page">&#8593;</a>
+
+    <!-- Scripts placés à la fin du body : les éléments HTML existent déjà quand ils s'exécutent -->
+    <script src="js/script.js"></script>
+    <script src="js/temoignage.js"></script>
+</body>
+</html>

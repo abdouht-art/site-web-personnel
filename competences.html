@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compétences informatiques | Abderahmen HATIT</title>
+    <!-- Toutes les pages utilisent la même feuille de style externe -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="haut">
+
+    <!-- ===================== EN-TÊTE (commun à toutes les pages) ===================== -->
+    <header class="entete">
+        <div class="entete-haut">
+            <div class="identite">
+                <a href="index.html" class="logo">Abderahmen <span>HATIT</span></a>
+                <p class="slogan">Site personnel – Élève ingénieure en Génie Informatique à l'IIT</p>
+            </div>
+            <!-- Bouton visible uniquement sur tablette / mobile (voir js/script.js) -->
+            <button type="button" class="bouton-menu" id="boutonMenu">&#9776; Menu</button>
+        </div>
+
+        <!-- Menu de navigation principal -->
+        <nav>
+            <ul id="menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="parcours.html">Parcours</a></li>
+                <li><a href="competences.html" class="actif">Compétences</a></li>
+                <li><a href="stages.html">Stages</a></li>
+                <li><a href="evenements.html">Événements</a></li>
+                <li><a href="matieres.html">Matières</a></li>
+                <li><a href="passions.html">Passions</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+                <li><a href="temoignage.html">Témoignage</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ===================== CONTENU PRINCIPAL ===================== -->
+    <main>
+        <section class="banniere">
+            <h1>Compétences informatiques</h1>
+            <p>Langages, environnements de développement, frameworks, SGBD et méthodes</p>
+        </section>
+
+        <!-- Boutons de filtre : gérés en JavaScript (js/competences.js) -->
+        <section class="filtres">
+            <h2 class="cache">Filtrer les compétences</h2>
+            <button type="button" class="filtre" id="filtre-tout">Tout afficher</button>
+            <button type="button" class="filtre" id="filtre-programmation">Programmation</button>
+            <button type="button" class="filtre" id="filtre-web">Développement web</button>
+            <button type="button" class="filtre" id="filtre-outils">Outils &amp; méthodes</button>
+            <button type="button" class="filtre" id="filtre-langues">Langues</button>
+        </section>
+
+        <section class="carte bloc-competence" id="programmation">
+            <h2>&#128187; Langages de programmation</h2>
+            <div class="ligne">
+                <div class="colonne">
+                    <div class="competence">
+                        <p><strong>C</strong> <span class="petit">– niveau débutant</span></p>
+                        <div class="barre"><div class="niveau n40"></div></div>
+                    </div>
+                </div>
+                <div class="colonne">
+                    <div class="competence">
+                        <p><strong>Python</strong> <span class="petit">– niveau débutant</span></p>
+                        <div class="barre"><div class="niveau n40"></div></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="carte bloc-competence" id="web">
+            <h2>&#127760; Développement web</h2>
+            <div class="ligne">
+                <div class="colonne">
+                    <div class="competence">
+                        <p><strong>HTML5</strong> <span class="petit">– niveau débutant</span></p>
+                        <div class="barre"><div class="niveau n40"></div></div>
+                    </div>
+                    <div class="competence">
+                        <p><strong>CSS3</strong> <span class="petit">– niveau débutant</span></p>
+                        <div class="barre"><div class="niveau n40"></div></div>
+                    </div>
+                </div>
+                <div class="colonne">
+                    <div class="competence">
+                        <p><strong>JavaScript</strong> <span class="petit">– niveau débutant</span></p>
+                        <div class="barre"><div class="niveau n40"></div></div>
+                    </div>
+                    <p class="petit">Langages appris dans le module <strong>Programmation Web I</strong>
+                    et mis en pratique dans ce site.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="carte bloc-competence" id="outils">
+            <h2>&#128295; Environnements de développement, frameworks, SGBD &amp; méthodes agiles</h2>
+            <p class="a-completer">&#128221; À compléter : les logiciels que j'utilise (ex. éditeur de code),
+            les frameworks, les SGBD (bases de données) et les méthodes agiles que je connais.</p>
+        </section>
+
+        <section class="carte bloc-competence" id="langues">
+            <h2>&#128483;&#65039; Langues</h2>
+            <div class="competence">
+                <p><strong>Français</strong> <span class="petit">– niveau B2 (certificat)</span></p>
+                <div class="barre"><div class="niveau n75"></div></div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===================== PIED DE PAGE (commun à toutes les pages) ===================== -->
+    <footer>
+        <div class="pied-colonnes">
+            <section class="colonne">
+                <h3>À propos</h3>
+                <p>Site personnel réalisé dans le cadre du mini-projet de Programmation Web I
+                (1ère année Génie Informatique, IIT – 2026/2027).</p>
+            </section>
+            <section class="colonne">
+                <h3>Liens rapides</h3>
+                <ul>
+                    <li><a href="parcours.html">Parcours académique</a></li>
+                    <li><a href="quiz.html">Tester ses connaissances (quiz)</a></li>
+                    <li><a href="contact.html">Me contacter</a></li>
+                </ul>
+            </section>
+            <section class="colonne">
+                <h3>Contact</h3>
+                <ul>
+                    <li>&#9993;&#65039; <a href="mailto:hatitabderahmen9@gmail.com">hatitabderahmen9@gmail.com</a></li>
+                    <li>&#128222; +216 21 030 685</li>
+                    <li>&#128205; Sfax, Tunisie</li>
+                </ul>
+            </section>
+        </div>
+        <p class="copyright">&copy; 2026 Abderahmen Hatit – Mini-projet Programmation Web I – Institut International de Technologie</p>
+    </footer>
+
+    <!-- Lien vers l'ancre « haut » (id de la balise body) -->
+    <a href="#haut" class="retour-haut" title="Retour en haut de la page">&#8593;</a>
+
+    <!-- Scripts placés à la fin du body : les éléments HTML existent déjà quand ils s'exécutent -->
+    <script src="js/script.js"></script>
+    <script src="js/competences.js"></script>
+</body>
+</html>

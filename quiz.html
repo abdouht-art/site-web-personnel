@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz | Abderahmen HATIT</title>
+    <!-- Toutes les pages utilisent la même feuille de style externe -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="haut">
+
+    <!-- ===================== EN-TÊTE (commun à toutes les pages) ===================== -->
+    <header class="entete">
+        <div class="entete-haut">
+            <div class="identite">
+                <a href="index.html" class="logo">Abderahmen <span>HATIT</span></a>
+                <p class="slogan">Site personnel – Élève ingénieure en Génie Informatique à l'IIT</p>
+            </div>
+            <!-- Bouton visible uniquement sur tablette / mobile (voir js/script.js) -->
+            <button type="button" class="bouton-menu" id="boutonMenu">&#9776; Menu</button>
+        </div>
+
+        <!-- Menu de navigation principal -->
+        <nav>
+            <ul id="menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="parcours.html">Parcours</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="stages.html">Stages</a></li>
+                <li><a href="evenements.html">Événements</a></li>
+                <li><a href="matieres.html">Matières</a></li>
+                <li><a href="passions.html">Passions</a></li>
+                <li><a href="quiz.html" class="actif">Quiz</a></li>
+                <li><a href="temoignage.html">Témoignage</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ===================== CONTENU PRINCIPAL ===================== -->
+    <main>
+        <section class="banniere">
+            <h1>Quiz : HTML, CSS &amp; JavaScript</h1>
+            <p>12 questions pour tester vos connaissances en développement web – note sur 20</p>
+        </section>
+
+        <section class="carte">
+            <h2>Règles du jeu</h2>
+            <ul>
+                <li>Répondez aux <strong>12 questions</strong> ci-dessous (boutons radio, cases à cocher, listes et nombres).</li>
+                <li>Pour les questions à cases à cocher, <mark>plusieurs réponses</mark> peuvent être justes : il faut toutes les trouver.</li>
+                <li>Cliquez sur <strong>« Valider mes réponses »</strong> pour obtenir votre note et la liste des réponses correctes.</li>
+            </ul>
+            <p class="message-info" id="progression">Progression : 0 / 12 questions répondues</p>
+        </section>
+
+        <!-- Formulaire du quiz : corrigé en JavaScript (js/quiz.js) -->
+        <form id="formQuiz" name="formQuiz" onchange="mettreAJourProgression()" onreset="reinitialiserQuiz()">
+
+            <fieldset>
+                <legend>Avant de commencer</legend>
+                <p class="champ">
+                    <label for="prenom">Votre prénom (facultatif) :</label><br>
+                    <input type="text" id="prenom" placeholder="Ex : Amine" maxlength="30">
+                </p>
+            </fieldset>
+
+            <fieldset class="question" id="bloc-q1">
+                <legend>Question 1 – 1,5 pt</legend>
+                <p class="enonce">Que signifie l'abréviation HTML ?</p>
+                <input type="radio" name="q1" value="a" id="q1a"> <label for="q1a">HyperText Markup Language</label><br>
+                <input type="radio" name="q1" value="b" id="q1b"> <label for="q1b">High Tech Modern Language</label><br>
+                <input type="radio" name="q1" value="c" id="q1c"> <label for="q1c">HyperTransfer Markup Language</label><br>
+                <input type="radio" name="q1" value="d" id="q1d"> <label for="q1d">Home Tool Markup Language</label>
+            </fieldset>
+
+            <fieldset class="question" id="bloc-q2">
+                <legend>Question 2 – 1,5 pt</legend>
+                <p class="enonce">Quelle balise HTML5 sert à définir le menu de navigation principal ?</p>
+                <input type="radio" name="q2" value="a" id="q2a"> <label for="q2a">&lt;menu&gt;</label><br>
+                <input type="radio" name="q2" value="b" id="q2b"> <label for="q2b">&lt;nav&gt;</label><br>
+                <input type="radio" name="q2" value="c" id="q2c"> <label for="q2c">&lt;navigation&gt;</label><br>
+                <input type="radio" name="q2" value="d" id="q2d"> <label for="q2d">&lt;head&gt;</label>
+            </fieldset>
+
+            <fieldset class="question" id="bloc-q3">
+                <legend>Question 3 – 1,5 pt</legend>
+                <p class="enonce"><label for="q3">Quelle propriété CSS permet de changer la couleur de fond d'un élément ?</label></p>
+                <select name="q3" id="q3">
+                    <option value="">-- Choisissez une réponse --</option>
+                    <option value="color">color</option>
+                    <option value="background-color">background-color</option>
+                    <option value="bgcolor">bgcolor</option>
+                    <option value="font-color">font-color</option>
+                </select>
+            </fieldset>
+
+            <fieldset class="question" id="bloc-q4">
+                <legend>Question 4 – 2 pts</legend>
+                <p class="enonce">Parmi ces balises, lesquelles sont des balises sémantiques HTML5 ? (plusieurs réponses)</p>
+                <input type="checkbox" name="q4" value="header" id="q4a"> <label for="q4a">&lt;header&gt;</label><br>
+                <input type="checkbox" name="q4" value="div" id="q4b"> <label for="q4b">&lt;div&gt;</label><br>
+                <input type="checkbox" name="q4" value="article" id="q4c"> <label for="q4c">&lt;article&gt;</label><br>
+                <input type="checkbox" name="q4" value="span" id="q4d"> <label for="q4d">&lt;span&gt;</label><br>
+                <input type="checkbox" name="q4" value="footer" id="q4e"> <label for="q4e">&lt;footer&gt;</label>
+            </fieldset>
+
+            <fieldset class="question" id="bloc-q5">
+                <legend>Question 5 – 1,5 pt</legend>
+                <p class="enonce">Quel sélecteur CSS cible l'élément qui possède l'attribut id="menu" ?</p>
+                <input type="radio" name="q5" value="a" id="q5a"> <label for="q5a">.menu</label><br>
+                <input type="radio" name="q5" value="b" id="q5b"> <label for="q5b">#menu</label><br>
+                <input type="radio" name="q5" value="c" id="q5c"> <label for="q5c">menu</label><br>
+                <input type="radio" name="q5" value="d" id="q5d"> <label for="q5d">*menu</label>
+            </fieldset>
+
+            <fieldset class="question" id="bloc-q6">
+                <legend>Question 6 – 2 pts</legend>
+                <p class="enonce"><label for="q6">Combien de niveaux de titres existe-t-il en HTML (de &lt;h1&gt; à &lt;h?&gt;) ?</label></p>
+                <input type="number" name="q6" id="q6" min="1" max="10" placeholder="?">
+            </fieldset>
+
+            <fieldset class="question" id="bloc-q7">
+                <legend>Question 7 – 1,5 pt</legend>
+                <p class="enonce">Quelle méthode JavaScript permet de récupérer un élément grâce à son identifiant ?</p>
+                <input type="radio" name="q7" value="a" id="q7a"> <label for="q7a">document.getElement()</label><br>
+                <input type="radio" name="q7" value="b" id="q7b"> <label for="q7b">window.findId()</label><br>
+                <input type="radio" name="q7" value="c" id="q7c"> <label for="q7c">document.getElementById()</label><br>
+                <input type="radio" name="q7" value="d" id="q7d"> <label for="q7d">document.write()</label>
+            </fieldset>
+
+            <fieldset class="question" id="bloc-q8">
+                <legend>Question 8 – 2 pts</legend>
+                <p class="enonce">Quelles méthodes JavaScript affichent une boîte de dialogue ? (plusieurs réponses)</p>
+                <input type="checkbox" name="q8" value="alert" id="q8a"> <label for="q8a">alert()</label><br>
+                <input type="checkbox" name="q8" value="confirm" id="q8b"> <label for="q8b">confirm()</label><br>
+                <input type="checkbox" name="q8" value="prompt" id="q8c"> <label for="q8c">prompt()</label><br>
+                <input type="checkbox" name="q8" value="message" id="q8d"> <label for="q8d">message()</label>
+            </fieldset>
+
+            <fieldset class="question" id="bloc-q9">
+                <legend>Question 9 – 1,5 pt</legend>
+                <p class="enonce"><label for="q9">Quel attribut de la balise &lt;a&gt; ouvre le lien dans un nouvel onglet ?</label></p>
+                <select name="q9" id="q9">
+                    <option value="">-- Choisissez une réponse --</option>
+                    <option value="href">href="_new"</option>
+                    <option value="target">target="_blank"</option>
+                    <option value="rel">rel="tab"</option>
+                    <option value="open">open="new"</option>
+                </select>
+            </fieldset>
+
+            <fieldset class="question" id="bloc-q10">
+                <legend>Question 10 – 1,5 pt</legend>
+                <p class="enonce">En JavaScript, quel est le résultat de l'expression "2" + 3 ?</p>
+                <input type="radio" name="q10" value="a" id="q10a"> <label for="q10a">5</label><br>
+                <input type="radio" name="q10" value="b" id="q10b"> <label for="q10b">"23"</label><br>
+                <input type="radio" name="q10" value="c" id="q10c"> <label for="q10c">Une erreur</label><br>
+                <input type="radio" name="q10" value="d" id="q10d"> <label for="q10d">undefined</label>
+            </fieldset>
+
+            <fieldset class="question" id="bloc-q11">
+                <legend>Question 11 – 1,5 pt</legend>
+                <p class="enonce">Quelle propriété CSS permet d'arrondir les coins d'un bloc ?</p>
+                <input type="radio" name="q11" value="a" id="q11a"> <label for="q11a">corner-round</label><br>
+                <input type="radio" name="q11" value="b" id="q11b"> <label for="q11b">border-round</label><br>
+                <input type="radio" name="q11" value="c" id="q11c"> <label for="q11c">radius</label><br>
+                <input type="radio" name="q11" value="d" id="q11d"> <label for="q11d">border-radius</label>
+            </fieldset>
+
+            <fieldset class="question" id="bloc-q12">
+                <legend>Question 12 – 2 pts</legend>
+                <p class="enonce">Quelles propriétés CSS font partie du modèle des boîtes ? (plusieurs réponses)</p>
+                <input type="checkbox" name="q12" value="margin" id="q12a"> <label for="q12a">margin</label><br>
+                <input type="checkbox" name="q12" value="padding" id="q12b"> <label for="q12b">padding</label><br>
+                <input type="checkbox" name="q12" value="color" id="q12c"> <label for="q12c">color</label><br>
+                <input type="checkbox" name="q12" value="border" id="q12d"> <label for="q12d">border</label><br>
+                <input type="checkbox" name="q12" value="font-family" id="q12e"> <label for="q12e">font-family</label>
+            </fieldset>
+
+            <!-- type="button" : le clic appelle la fonction JavaScript (pas d'envoi au serveur) -->
+            <p class="boutons-quiz">
+                <input type="button" value="Valider mes réponses" class="bouton" onclick="corrigerQuiz()">
+                <input type="reset" value="Recommencer" class="bouton bouton-secondaire">
+            </p>
+        </form>
+
+        <!-- Zone où JavaScript affiche la note et la correction -->
+        <div id="resultat"></div>
+    </main>
+
+    <!-- ===================== PIED DE PAGE (commun à toutes les pages) ===================== -->
+    <footer>
+        <div class="pied-colonnes">
+            <section class="colonne">
+                <h3>À propos</h3>
+                <p>Site personnel réalisé dans le cadre du mini-projet de Programmation Web I
+                (1ère année Génie Informatique, IIT – 2026/2027).</p>
+            </section>
+            <section class="colonne">
+                <h3>Liens rapides</h3>
+                <ul>
+                    <li><a href="parcours.html">Parcours académique</a></li>
+                    <li><a href="quiz.html">Tester ses connaissances (quiz)</a></li>
+                    <li><a href="contact.html">Me contacter</a></li>
+                </ul>
+            </section>
+            <section class="colonne">
+                <h3>Contact</h3>
+                <ul>
+                    <li>&#9993;&#65039; <a href="mailto:hatitabderahmen9@gmail.com">hatitabderahmen9@gmail.com</a></li>
+                    <li>&#128222; +216 21 030 685</li>
+                    <li>&#128205; Sfax, Tunisie</li>
+                </ul>
+            </section>
+        </div>
+        <p class="copyright">&copy; 2026 Abderahmen Hatit – Mini-projet Programmation Web I – Institut International de Technologie</p>
+    </footer>
+
+    <!-- Lien vers l'ancre « haut » (id de la balise body) -->
+    <a href="#haut" class="retour-haut" title="Retour en haut de la page">&#8593;</a>
+
+    <!-- Scripts placés à la fin du body : les éléments HTML existent déjà quand ils s'exécutent -->
+    <script src="js/script.js"></script>
+    <script src="js/quiz.js"></script>
+</body>
+</html>

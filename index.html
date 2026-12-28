@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accueil | Abderahmen HATIT</title>
+    <!-- Toutes les pages utilisent la même feuille de style externe -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="haut">
+
+    <!-- ===================== EN-TÊTE (commun à toutes les pages) ===================== -->
+    <header class="entete">
+        <div class="entete-haut">
+            <div class="identite">
+                <a href="index.html" class="logo">Abderahmen <span>HATIT</span></a>
+                <p class="slogan">Site personnel – Élève ingénieure en Génie Informatique à l'IIT</p>
+            </div>
+            <!-- Bouton visible uniquement sur tablette / mobile (voir js/script.js) -->
+            <button type="button" class="bouton-menu" id="boutonMenu">&#9776; Menu</button>
+        </div>
+
+        <!-- Menu de navigation principal -->
+        <nav>
+            <ul id="menu">
+                <li><a href="index.html" class="actif">Accueil</a></li>
+                <li><a href="parcours.html">Parcours</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="stages.html">Stages</a></li>
+                <li><a href="evenements.html">Événements</a></li>
+                <li><a href="matieres.html">Matières</a></li>
+                <li><a href="passions.html">Passions</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+                <li><a href="temoignage.html">Témoignage</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ===================== CONTENU PRINCIPAL ===================== -->
+    <main>
+        <!-- Section de présentation : photo + biographie + réseaux sociaux -->
+        <section class="hero">
+            <div class="hero-photo">
+                <img src="images/profil.png" alt="Photo de profil d'Abderahmen Hatit" title="Abderahmen Hatit">
+            </div>
+            <div class="hero-texte">
+                <h1>Bonjour, je suis <span>Abderahmen Hatit</span></h1>
+                <p class="sous-titre">Élève ingénieure en Génie Informatique à l'IIT</p>
+                <p class="bio">
+                    Bienvenue sur mon site personnel ! Je suis actuellement en <strong>1ère année du cycle
+                    ingénieur en Génie Informatique</strong> à l'Institut International de Technologie (IIT)
+                    de Sfax, après un <strong>baccalauréat Sciences</strong> obtenu en 2023 avec la mention
+                    Bien et deux années de classes préparatoires à l'IPEIS.
+                </p>
+                <p class="bio">
+                    Je découvre la programmation en <mark>C</mark> et en <mark>Python</mark> ainsi que le
+                    développement web (HTML, CSS et JavaScript). En dehors des études, je suis
+                    passionnée de <strong>gaming</strong>. Ce site présente mon parcours, mes compétences
+                    et mes passions. Bonne visite !
+                </p>
+                <p class="actions">
+                    <a href="parcours.html" class="bouton">Découvrir mon parcours</a>
+                    <a href="contact.html" class="bouton bouton-secondaire">Me contacter</a>
+                </p>
+                <!-- Icônes de liens : GitHub (nouvel onglet) et e-mail -->
+                <div class="reseaux">
+                    <a href="https://github.com/abdouht-art" target="_blank" title="Mes projets sur GitHub"><img src="images/icones/github.png" alt="GitHub"></a>
+                    <a href="mailto:hatitabderahmen9@gmail.com" title="M'envoyer un e-mail"><img src="images/icones/email.png" alt="E-mail"></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quelques chiffres clés -->
+        <section class="carte">
+            <h2>En quelques chiffres</h2>
+            <div class="ligne">
+                <div class="colonne chiffre">
+                    <strong>2023</strong>
+                    <p>baccalauréat obtenu (mention Bien)</p>
+                </div>
+                <div class="colonne chiffre">
+                    <strong>2</strong>
+                    <p>années de classes préparatoires</p>
+                </div>
+                <div class="colonne chiffre">
+                    <strong>5</strong>
+                    <p>langages informatiques découverts</p>
+                </div>
+                <div class="colonne chiffre">
+                    <strong>10</strong>
+                    <p>pages sur ce site</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Vidéo de présentation + encadré complémentaire -->
+        <section class="carte">
+            <h2>Ma présentation en vidéo</h2>
+            <div class="ligne">
+                <div class="colonne-large">
+                    <video controls poster="videos/poster.jpg" width="640">
+                        <source src="videos/presentation.mp4" type="video/mp4">
+                        <source src="videos/presentation.webm" type="video/webm">
+                        Votre navigateur ne prend pas en charge la balise vidéo.
+                    </video>
+                </div>
+                <aside class="colonne">
+                    <h3>&#128203; En bref</h3>
+                    <ul class="infos">
+                        <li>&#127891; 1ère année Génie Informatique – IIT</li>
+                        <li>&#128205; Sfax, Tunisie</li>
+                        <li>&#128220; Bac Sciences 2023 – mention Bien</li>
+                        <li>&#128483;&#65039; Français : niveau B2</li>
+                        <li>&#127918; Passion : le gaming</li>
+                        <li>&#128187; <a href="https://github.com/abdouht-art" target="_blank">github.com/abdouht-art</a></li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+
+        <!-- Accès rapide aux autres pages du site -->
+        <section>
+            <h2>Explorer mon site</h2>
+            <div class="ligne">
+                <a href="parcours.html" class="colonne carte-lien">
+                    <p class="icone-carte">&#127891;</p>
+                    <h3>Parcours académique</h3>
+                    <p>Mes études et les diplômes obtenus.</p>
+                </a>
+                <a href="competences.html" class="colonne carte-lien">
+                    <p class="icone-carte">&#128187;</p>
+                    <h3>Compétences</h3>
+                    <p>Les langages que je découvre.</p>
+                </a>
+                <a href="stages.html" class="colonne carte-lien">
+                    <p class="icone-carte">&#128188;</p>
+                    <h3>Stages &amp; expériences</h3>
+                    <p>Mes expériences et mes projets.</p>
+                </a>
+            </div>
+            <div class="ligne">
+                <a href="evenements.html" class="colonne carte-lien">
+                    <p class="icone-carte">&#127908;</p>
+                    <h3>Événements</h3>
+                    <p>Manifestations, formations et événements.</p>
+                </a>
+                <a href="matieres.html" class="colonne carte-lien">
+                    <p class="icone-carte">&#128218;</p>
+                    <h3>Matières &amp; projets</h3>
+                    <p>Les matières étudiées et mes travaux.</p>
+                </a>
+                <a href="passions.html" class="colonne carte-lien">
+                    <p class="icone-carte">&#127918;</p>
+                    <h3>Passions</h3>
+                    <p>Le gaming, mes sports et mes qualités.</p>
+                </a>
+            </div>
+            <div class="ligne">
+                <a href="quiz.html" class="colonne carte-lien">
+                    <p class="icone-carte">&#10067;</p>
+                    <h3>Quiz</h3>
+                    <p>Testez vos connaissances en HTML, CSS et JavaScript !</p>
+                </a>
+                <a href="temoignage.html" class="colonne carte-lien">
+                    <p class="icone-carte">&#128172;</p>
+                    <h3>Témoignage</h3>
+                    <p>Mon avis sur l'IIT.</p>
+                </a>
+                <a href="contact.html" class="colonne carte-lien">
+                    <p class="icone-carte">&#9993;&#65039;</p>
+                    <h3>Contact</h3>
+                    <p>Envoyez-moi un message.</p>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===================== PIED DE PAGE (commun à toutes les pages) ===================== -->
+    <footer>
+        <div class="pied-colonnes">
+            <section class="colonne">
+                <h3>À propos</h3>
+                <p>Site personnel réalisé dans le cadre du mini-projet de Programmation Web I
+                (1ère année Génie Informatique, IIT – 2026/2027).</p>
+            </section>
+            <section class="colonne">
+                <h3>Liens rapides</h3>
+                <ul>
+                    <li><a href="parcours.html">Parcours académique</a></li>
+                    <li><a href="quiz.html">Tester ses connaissances (quiz)</a></li>
+                    <li><a href="contact.html">Me contacter</a></li>
+                </ul>
+            </section>
+            <section class="colonne">
+                <h3>Contact</h3>
+                <ul>
+                    <li>&#9993;&#65039; <a href="mailto:hatitabderahmen9@gmail.com">hatitabderahmen9@gmail.com</a></li>
+                    <li>&#128222; +216 21 030 685</li>
+                    <li>&#128205; Sfax, Tunisie</li>
+                </ul>
+            </section>
+        </div>
+        <p class="copyright">&copy; 2026 Abderahmen Hatit – Mini-projet Programmation Web I – Institut International de Technologie</p>
+    </footer>
+
+    <!-- Lien vers l'ancre « haut » (id de la balise body) -->
+    <a href="#haut" class="retour-haut" title="Retour en haut de la page">&#8593;</a>
+
+    <!-- Scripts placés à la fin du body : les éléments HTML existent déjà quand ils s'exécutent -->
+    <script src="js/script.js"></script>
+</body>
+</html>
