@@ -4,6 +4,8 @@ Mini-projet de **Programmation Web I** (1ère année Génie Informatique, IIT �
 création d'un site web personnel en **HTML5**, **CSS3** et **JavaScript**, en utilisant
 uniquement les notions vues en cours.
 
+**Site en ligne :** https://abdouht-art.github.io/site-web-personnel/
+
 ## Pages du site
 
 | Page | Contenu |
@@ -84,4 +86,4 @@ Ouvrir `index.html` dans un navigateur (aucune installation nécessaire).
 
 1. Créer un dépôt sur GitHub et y déposer **le contenu** de ce dossier (`index.html` à la racine).
 2. Dans le dépôt : **Settings → Pages → Branch : `main` / `(root)` → Save**.
-3. Le site est en ligne après une ou deux minutes à l'adresse `https://<pseudo>.github.io/<nom-du-depot>/`.
+3. Le site est en ligne après une ou deux minutes, ici : https://abdouht-art.github.io/site-web-personnel/
