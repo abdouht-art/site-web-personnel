@@ -4,7 +4,7 @@
    ===================================================================== */
 
 // Tableau contenant les id des sections de compétences
-var categories = ["programmation", "web", "outils", "langues"];
+var categories = ["programmation", "web", "langues"];
 
 // Affiche uniquement la catégorie demandée ("tout" = toutes les catégories)
 function filtrer(categorie) {
@@ -37,7 +37,6 @@ function filtrer(categorie) {
 document.getElementById("filtre-tout").addEventListener("click", () => filtrer("tout"));
 document.getElementById("filtre-programmation").addEventListener("click", () => filtrer("programmation"));
 document.getElementById("filtre-web").addEventListener("click", () => filtrer("web"));
-document.getElementById("filtre-outils").addEventListener("click", () => filtrer("outils"));
 document.getElementById("filtre-langues").addEventListener("click", () => filtrer("langues"));
 
 // État de départ : tout est affiché et le bouton « Tout afficher » est actif
