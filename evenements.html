@@ -41,29 +41,77 @@
     <main>
         <section class="banniere">
             <h1>Manifestations &amp; événements</h1>
-            <p>Conférences scientifiques, journées de formation et événements auxquels j'ai participé</p>
+            <p>Les événements et journées de formation auxquels j'ai participé à l'IIT</p>
+        </section>
+
+        <!-- Chaque événement est un contenu autonome : balise article -->
+        <section class="carte">
+            <h2>&#127881; Événements à l'IIT</h2>
+            <article>
+                <header>
+                    <h3>Journée d'intégration des nouveaux élèves ingénieurs</h3>
+                    <p><span class="etiquette">Septembre 2026</span> <span class="etiquette">Vie étudiante</span></p>
+                </header>
+                <img src="images/evenements/integration.jpg" alt="Illustration de la journée d'intégration" class="flottante">
+                <ul class="infos">
+                    <li>&#128205; <strong>Lieu :</strong> Institut International de Technologie (IIT), Sfax</li>
+                    <li>&#9201;&#65039; <strong>Durée :</strong> une journée</li>
+                    <li>&#127919; <strong>Programme :</strong> accueil des nouveaux élèves, présentation du cycle
+                    ingénieur et des filières, découverte des clubs étudiants et visite des locaux.</li>
+                </ul>
+                <p>Cette journée m'a permis de <strong>rencontrer les élèves de ma promotion</strong> et de
+                découvrir l'organisation de l'école dès la rentrée.</p>
+            </article>
         </section>
 
         <section class="carte">
-            <h2>&#128300; Manifestations scientifiques</h2>
-            <p class="a-completer">&#128221; À compléter : conférences ou journées scientifiques auxquelles
-            j'ai participé (titre, date, lieu, ce que j'en retiens).</p>
+            <h2>&#128218; Journée de formation</h2>
+            <article>
+                <header>
+                    <h3>Atelier d'initiation à Git et GitHub</h3>
+                    <p><span class="etiquette">Novembre 2026</span> <span class="etiquette">Formation</span></p>
+                </header>
+                <img src="images/evenements/atelier-git.jpg" alt="Illustration de l'atelier Git et GitHub" class="flottante">
+                <ul class="infos">
+                    <li>&#128205; <strong>Lieu :</strong> Institut International de Technologie (IIT), Sfax</li>
+                    <li>&#9201;&#65039; <strong>Durée :</strong> une demi-journée</li>
+                    <li>&#127919; <strong>Contenu :</strong> notions de dépôt, de <em>commit</em> et de <em>push</em>,
+                    création d'un compte GitHub et publication d'une page web avec GitHub Pages.</li>
+                </ul>
+                <p>J'ai mis ces notions en pratique pour <mark>héberger ce site personnel sur GitHub</mark>.</p>
+            </article>
         </section>
 
-        <div class="ligne">
-            <section class="carte colonne">
-                <h2>&#128218; Journées de formation</h2>
-                <p class="a-completer">&#128221; À compléter : ateliers et formations suivis.</p>
-            </section>
-            <section class="carte colonne">
-                <h2>&#127881; Autres événements</h2>
-                <p class="a-completer">&#128221; À compléter : événements à l'IIT ou ailleurs (clubs, compétitions…).</p>
-            </section>
-        </div>
-
+        <!-- Tableau récapitulatif -->
         <section class="carte">
-            <h2>&#128247; Galerie photos</h2>
-            <p class="a-completer">&#128221; À compléter : photos de ces événements (dossier images/evenements).</p>
+            <h2>&#128197; Récapitulatif</h2>
+            <div class="tableau-defilant">
+                <table>
+                    <caption>Événements auxquels j'ai participé</caption>
+                    <thead>
+                        <tr>
+                            <th>Événement</th>
+                            <th>Type</th>
+                            <th>Date</th>
+                            <th>Lieu</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Journée d'intégration</td>
+                            <td>Vie étudiante</td>
+                            <td>Septembre 2026</td>
+                            <td>IIT, Sfax</td>
+                        </tr>
+                        <tr>
+                            <td>Atelier Git et GitHub</td>
+                            <td>Formation</td>
+                            <td>Novembre 2026</td>
+                            <td>IIT, Sfax</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
         </section>
     </main>
 
