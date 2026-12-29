@@ -16,7 +16,7 @@ uniquement les notions vues en cours.
 | `stages.html` | Stages et expériences de projet : lieu, durée, objectif (détails affichés en JavaScript) |
 | `evenements.html` | Manifestations scientifiques, journées de formation et événements |
 | `matieres.html` | Matières étudiées (tableau avec fusion de cellules), projet et exercices |
-| `passions.html` | Passion (gaming), sports, qualités et citations (JavaScript) |
+| `passions.html` | Passion (gaming), qualités et citations (JavaScript) |
 | `quiz.html` | Quiz de 12 questions noté sur 20 avec la liste des réponses correctes |
 | `temoignage.html` | Témoignage sur l'IIT, évaluation et formulaire d'avis |
 | `contact.html` | Formulaire de contact qui envoie un e-mail (`mailto:`) |
@@ -31,7 +31,7 @@ site-web-personnel/
 ├── stages.html  ← stages et expériences
 ├── evenements.html  ← manifestations et événements
 ├── matieres.html  ← matières étudiées et projets
-├── passions.html  ← passions, sports et qualités
+├── passions.html  ← passions et qualités
 ├── quiz.html  ← quiz de 12 questions
 ├── temoignage.html  ← témoignage sur l'IIT
 ├── contact.html  ← formulaire de contact
